@@ -3,97 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="About Code aur Chai - Learn about our mission and values.">
-    <title>About - Code aur Chai</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <title>About | Code aur Chai - Patna University</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
 </head>
-<body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">
-                <h1>Code aur Chai</h1>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <a href="index.html" class="flex items-center">
+                    <i data-lucide="coffee" class="h-8 w-8 text-orange-600 mr-2"></i>
+                    <div class="flex flex-col">
+                        <span class="font-bold text-xl tracking-tight text-gray-900 leading-none">Code aur Chai</span>
+                        <span class="text-xs text-gray-500 font-medium">Patna University</span>
+                    </div>
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-orange-600 transition">Home</a>
+                    <a href="about.html" class="text-orange-600 font-semibold transition">About</a>
+                    <a href="events.html" class="text-gray-600 hover:text-orange-600 transition">Events</a>
+                    <a href="team.html" class="text-gray-600 hover:text-orange-600 transition">Team</a>
+                    <a href="contact.html" class="bg-orange-600 text-white px-4 py-2 rounded-md hover:bg-orange-700 transition font-medium">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-gray-900 focus:outline-none">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
             </div>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" class="active">About</a></li>
-                <li><a href="events.html">Events</a></li>
-                <li><a href="team.html">Team</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-orange-600">Home</a>
+                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-orange-600 bg-gray-50">About</a>
+                <a href="events.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-orange-600">Events</a>
+                <a href="team.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-orange-600">Team</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-orange-600">Contact</a>
+            </div>
         </div>
     </nav>
 
-    <main>
-        <section class="page-header">
-            <div class="container">
-                <h2>About Us</h2>
-                <p>Building a vibrant coding community at Patna University</p>
+    <!-- About Content -->
+    <section class="bg-white py-16">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h1 class="text-4xl font-bold text-gray-900 mb-8 text-center">About Us</h1>
+            <div class="prose prose-lg mx-auto text-gray-600">
+                <p class="mb-6">
+                    Code aur Chai was founded with a simple idea: <strong>Technology is best learned together.</strong> 
+                    Established in 2023 at Patna University, we noticed a gap between academic curriculum and industry demands. 
+                    We wanted to create a space where students could bridge that gap while enjoying a warm cup of tea.
+                </p>
+                <h3 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Our Vision</h3>
+                <p class="mb-6">
+                    To create a thriving ecosystem of student developers in Bihar who are ready to take on global technical challenges.
+                </p>
+                <h3 class="text-2xl font-bold text-gray-900 mt-10 mb-4">Our Mission</h3>
+                <ul class="list-disc pl-5 space-y-2 mb-6">
+                    <li><strong>Learn:</strong> Provide accessible resources and mentorship.</li>
+                    <li><strong>Collaborate:</strong> Foster a culture of peer-to-peer learning.</li>
+                    <li><strong>Grow:</strong> Help students land internships and jobs.</li>
+                    <li><strong>Consistency:</strong> Make coding a daily habit.</li>
+                </ul>
+                <div class="bg-orange-50 p-6 rounded-lg border-l-4 border-orange-600 mt-8">
+                    <p class="text-orange-800 font-medium italic">"We write code, we sip chai, and we debug life."</p>
+                </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <section class="content-section">
-            <div class="container">
-                <div class="about-content">
-                    <div class="about-text">
-                        <h3>Our Mission</h3>
-                        <p>Code aur Chai is a student-led coding community at Patna University dedicated to fostering a collaborative learning environment. We believe in learning together, sharing knowledge, and building amazing things while enjoying a cup of chai.</p>
-                        
-                        <h3>What We Believe In</h3>
-                        <ul class="values-list">
-                            <li><strong>Community First:</strong> We believe in the power of community and peer learning.</li>
-                            <li><strong>Hands-on Learning:</strong> Practice makes perfect. We focus on practical, project-based learning.</li>
-                            <li><strong>Inclusive Environment:</strong> Everyone is welcome, regardless of their skill level.</li>
-                            <li><strong>Continuous Growth:</strong> We're always learning, always improving, always coding.</li>
-                        </ul>
-
-                        <h3>Why Join Us?</h3>
-                        <p>Whether you're a beginner taking your first steps in programming or an experienced coder looking to share your knowledge, Code aur Chai is the place for you. Join us to:</p>
-                        <ul class="values-list">
-                            <li>Learn new technologies and programming languages</li>
-                            <li>Work on real-world projects</li>
-                            <li>Network with fellow students and industry professionals</li>
-                            <li>Participate in hackathons and coding competitions</li>
-                            <li>Build your portfolio and gain practical experience</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Code aur Chai</h3>
-                    <p>Student coding community at Patna University</p>
-                </div>
-                <div class="footer-section">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="events.html">Events</a></li>
-                        <li><a href="team.html">Team</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Connect</h3>
-                    <p>Patna University<br>Bihar, India</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Code aur Chai. All rights reserved.</p>
-            </div>
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-500">
+            &copy; <script>document.write(new Date().getFullYear())</script> Code aur Chai. Patna University.
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script>lucide.createIcons();</script>
+
+    <script>
+        lucide.createIcons();
+        document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+    </script>
 </body>
 </html>

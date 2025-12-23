@@ -3,121 +3,152 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Events - Upcoming and past workshops, hackathons, and coding sessions.">
-    <title>Events - Code aur Chai</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <title>Events | Code aur Chai</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
 </head>
-<body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">
-                <h1>Code aur Chai</h1>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <a href="index.html" class="flex items-center">
+                    <i data-lucide="coffee" class="h-8 w-8 text-orange-600 mr-2"></i>
+                    <div class="flex flex-col">
+                        <span class="font-bold text-xl tracking-tight text-gray-900 leading-none">Code aur Chai</span>
+                        <span class="text-xs text-gray-500 font-medium">Patna University</span>
+                    </div>
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-600 hover:text-orange-600 transition">Home</a>
+                    <a href="about.html" class="text-gray-600 hover:text-orange-600 transition">About</a>
+                    <a href="events.html" class="text-orange-600 font-semibold transition">Events</a>
+                    <a href="team.html" class="text-gray-600 hover:text-orange-600 transition">Team</a>
+                    <a href="contact.html" class="bg-orange-600 text-white px-4 py-2 rounded-md hover:bg-orange-700 transition font-medium">Contact</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-gray-900 focus:outline-none">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
             </div>
-            <button class="nav-toggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="events.html" class="active">Events</a></li>
-                <li><a href="team.html">Team</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-orange-600">Home</a>
+                <a href="about.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-orange-600">About</a>
+                <a href="events.html" class="block px-3 py-2 rounded-md text-base font-medium text-orange-600 bg-gray-50">Events</a>
+                <a href="team.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-orange-600">Team</a>
+                <a href="contact.html" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-orange-600">Contact</a>
+            </div>
         </div>
     </nav>
 
-    <main>
-        <section class="page-header">
-            <div class="container">
-                <h2>Our Events</h2>
-                <p>Workshops, hackathons, and coding sessions</p>
+    <main class="flex-grow">
+        <section class="bg-white py-16">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl font-bold text-gray-900 mb-2">Our Events</h1>
+                <p class="text-gray-600">Workshops, hackathons, and coding sessions</p>
             </div>
         </section>
 
-        <section class="content-section">
-            <div class="container">
-                <h3>Upcoming Events</h3>
-                <div class="event-grid">
-                    <article class="event-card">
-                        <div class="event-date">
-                            <span class="date-day">15</span>
-                            <span class="date-month">Jan</span>
+        <section class="py-6 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-2xl font-bold text-gray-900 mb-6">Upcoming Events</h2>
+                <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                    <article class="p-6 bg-gray-50 rounded-xl hover:shadow-lg transition border border-gray-100 flex">
+                        <div class="flex-shrink-0 w-16 h-16 bg-orange-600 text-white rounded-lg flex flex-col items-center justify-center mr-4">
+                            <span class="text-2xl font-bold leading-none">15</span>
+                            <span class="text-[10px] uppercase tracking-wide">Jan</span>
                         </div>
-                        <div class="event-details">
-                            <h4>Web Development Workshop</h4>
-                            <p class="event-time">🕐 2:00 PM - 5:00 PM</p>
-                            <p class="event-location">📍 Computer Lab, Main Building</p>
-                            <p>Learn the fundamentals of HTML, CSS, and JavaScript. Perfect for beginners!</p>
-                        </div>
-                    </article>
-
-                    <article class="event-card">
-                        <div class="event-date">
-                            <span class="date-day">22</span>
-                            <span class="date-month">Jan</span>
-                        </div>
-                        <div class="event-details">
-                            <h4>Python Programming Session</h4>
-                            <p class="event-time">🕐 3:00 PM - 6:00 PM</p>
-                            <p class="event-location">📍 Seminar Hall</p>
-                            <p>Dive into Python programming with practical examples and hands-on exercises.</p>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900">Web Development Workshop</h3>
+                            <div class="mt-2 flex items-center text-gray-600 text-sm space-x-4">
+                                <span class="inline-flex items-center"><i data-lucide="clock" class="h-4 w-4 mr-1"></i>2:00 PM - 5:00 PM</span>
+                                <span class="inline-flex items-center"><i data-lucide="map-pin" class="h-4 w-4 mr-1"></i>Computer Lab, Main Building</span>
+                            </div>
+                            <p class="mt-3 text-gray-600">Learn the fundamentals of HTML, CSS, and JavaScript. Perfect for beginners!</p>
                         </div>
                     </article>
 
-                    <article class="event-card">
-                        <div class="event-date">
-                            <span class="date-day">05</span>
-                            <span class="date-month">Feb</span>
+                    <article class="p-6 bg-gray-50 rounded-xl hover:shadow-lg transition border border-gray-100 flex">
+                        <div class="flex-shrink-0 w-16 h-16 bg-orange-600 text-white rounded-lg flex flex-col items-center justify-center mr-4">
+                            <span class="text-2xl font-bold leading-none">22</span>
+                            <span class="text-[10px] uppercase tracking-wide">Jan</span>
                         </div>
-                        <div class="event-details">
-                            <h4>Hackathon 2024</h4>
-                            <p class="event-time">🕐 10:00 AM - 6:00 PM</p>
-                            <p class="event-location">📍 Campus Auditorium</p>
-                            <p>Full-day hackathon to build innovative solutions. Form teams and compete for prizes!</p>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900">Python Programming Session</h3>
+                            <div class="mt-2 flex items-center text-gray-600 text-sm space-x-4">
+                                <span class="inline-flex items-center"><i data-lucide="clock" class="h-4 w-4 mr-1"></i>3:00 PM - 6:00 PM</span>
+                                <span class="inline-flex items-center"><i data-lucide="map-pin" class="h-4 w-4 mr-1"></i>Seminar Hall</span>
+                            </div>
+                            <p class="mt-3 text-gray-600">Dive into Python programming with practical examples and hands-on exercises.</p>
+                        </div>
+                    </article>
+
+                    <article class="p-6 bg-gray-50 rounded-xl hover:shadow-lg transition border border-gray-100 flex">
+                        <div class="flex-shrink-0 w-16 h-16 bg-orange-600 text-white rounded-lg flex flex-col items-center justify-center mr-4">
+                            <span class="text-2xl font-bold leading-none">05</span>
+                            <span class="text-[10px] uppercase tracking-wide">Feb</span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900">Hackathon 2024</h3>
+                            <div class="mt-2 flex items-center text-gray-600 text-sm space-x-4">
+                                <span class="inline-flex items-center"><i data-lucide="clock" class="h-4 w-4 mr-1"></i>10:00 AM - 6:00 PM</span>
+                                <span class="inline-flex items-center"><i data-lucide="map-pin" class="h-4 w-4 mr-1"></i>Campus Auditorium</span>
+                            </div>
+                            <p class="mt-3 text-gray-600">Full-day hackathon to build innovative solutions. Form teams and compete for prizes!</p>
                         </div>
                     </article>
                 </div>
 
-                <h3 style="margin-top: 3rem;">Past Events</h3>
-                <div class="event-grid">
-                    <article class="event-card past-event">
-                        <div class="event-date">
-                            <span class="date-day">10</span>
-                            <span class="date-month">Dec</span>
+                <h2 class="text-2xl font-bold text-gray-900 mt-12 mb-6">Past Events</h2>
+                <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                    <article class="p-6 bg-white rounded-xl hover:shadow-lg transition border border-gray-100 flex opacity-90">
+                        <div class="flex-shrink-0 w-16 h-16 bg-gray-200 text-gray-800 rounded-lg flex flex-col items-center justify-center mr-4">
+                            <span class="text-2xl font-bold leading-none">10</span>
+                            <span class="text-[10px] uppercase tracking-wide">Dec</span>
                         </div>
-                        <div class="event-details">
-                            <h4>Git & GitHub Workshop</h4>
-                            <p class="event-time">🕐 2:00 PM - 4:00 PM</p>
-                            <p class="event-location">📍 Computer Lab</p>
-                            <p>Learned version control basics and collaborative coding with Git and GitHub.</p>
-                        </div>
-                    </article>
-
-                    <article class="event-card past-event">
-                        <div class="event-date">
-                            <span class="date-day">28</span>
-                            <span class="date-month">Nov</span>
-                        </div>
-                        <div class="event-details">
-                            <h4>Introduction to DSA</h4>
-                            <p class="event-time">🕐 3:00 PM - 5:00 PM</p>
-                            <p class="event-location">📍 Classroom 201</p>
-                            <p>Covered fundamental data structures and algorithms with problem-solving techniques.</p>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900">Git & GitHub Workshop</h3>
+                            <div class="mt-2 flex items-center text-gray-600 text-sm space-x-4">
+                                <span class="inline-flex items-center"><i data-lucide="clock" class="h-4 w-4 mr-1"></i>2:00 PM - 4:00 PM</span>
+                                <span class="inline-flex items-center"><i data-lucide="map-pin" class="h-4 w-4 mr-1"></i>Computer Lab</span>
+                            </div>
+                            <p class="mt-3 text-gray-600">Learned version control basics and collaborative coding with Git and GitHub.</p>
                         </div>
                     </article>
 
-                    <article class="event-card past-event">
-                        <div class="event-date">
-                            <span class="date-day">15</span>
-                            <span class="date-month">Nov</span>
+                    <article class="p-6 bg-white rounded-xl hover:shadow-lg transition border border-gray-100 flex opacity-90">
+                        <div class="flex-shrink-0 w-16 h-16 bg-gray-200 text-gray-800 rounded-lg flex flex-col items-center justify-center mr-4">
+                            <span class="text-2xl font-bold leading-none">28</span>
+                            <span class="text-[10px] uppercase tracking-wide">Nov</span>
                         </div>
-                        <div class="event-details">
-                            <h4>Code aur Chai Kickoff</h4>
-                            <p class="event-time">🕐 4:00 PM - 6:00 PM</p>
-                            <p class="event-location">📍 Main Hall</p>
-                            <p>Our inaugural event where we introduced the club and our vision to the students.</p>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900">Introduction to DSA</h3>
+                            <div class="mt-2 flex items-center text-gray-600 text-sm space-x-4">
+                                <span class="inline-flex items-center"><i data-lucide="clock" class="h-4 w-4 mr-1"></i>3:00 PM - 5:00 PM</span>
+                                <span class="inline-flex items-center"><i data-lucide="map-pin" class="h-4 w-4 mr-1"></i>Classroom 201</span>
+                            </div>
+                            <p class="mt-3 text-gray-600">Covered fundamental data structures and algorithms with problem-solving techniques.</p>
+                        </div>
+                    </article>
+
+                    <article class="p-6 bg-white rounded-xl hover:shadow-lg transition border border-gray-100 flex opacity-90">
+                        <div class="flex-shrink-0 w-16 h-16 bg-gray-200 text-gray-800 rounded-lg flex flex-col items-center justify-center mr-4">
+                            <span class="text-2xl font-bold leading-none">15</span>
+                            <span class="text-[10px] uppercase tracking-wide">Nov</span>
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-bold text-gray-900">Code aur Chai Kickoff</h3>
+                            <div class="mt-2 flex items-center text-gray-600 text-sm space-x-4">
+                                <span class="inline-flex items-center"><i data-lucide="clock" class="h-4 w-4 mr-1"></i>4:00 PM - 6:00 PM</span>
+                                <span class="inline-flex items-center"><i data-lucide="map-pin" class="h-4 w-4 mr-1"></i>Main Hall</span>
+                            </div>
+                            <p class="mt-3 text-gray-600">Our inaugural event where we introduced the club and our vision to the students.</p>
                         </div>
                     </article>
                 </div>
@@ -125,34 +156,23 @@
         </section>
     </main>
 
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Code aur Chai</h3>
-                    <p>Student coding community at Patna University</p>
-                </div>
-                <div class="footer-section">
-                    <h3>Quick Links</h3>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="about.html">About</a></li>
-                        <li><a href="events.html">Events</a></li>
-                        <li><a href="team.html">Team</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h3>Connect</h3>
-                    <p>Patna University<br>Bihar, India</p>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Code aur Chai. All rights reserved.</p>
-            </div>
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-12 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm text-gray-500">
+            &copy; <script>document.write(new Date().getFullYear())</script> Code aur Chai. Patna University.
         </div>
     </footer>
 
-    <script src="js/script.js"></script>
+    <script>lucide.createIcons();</script>
+
+    <script>
+        lucide.createIcons();
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        if (btn && menu) {
+            btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+        }
+    </script>
+
 </body>
 </html>
